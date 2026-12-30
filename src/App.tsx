@@ -7,6 +7,7 @@ import Services from './sections/Services';
 import Menu from './sections/Menu';
 import Testimonials from './sections/Testimonials';
 import Gallery from './sections/Gallery';
+import LocalFaq from './sections/LocalFaq';
 import Contact from './sections/Contact';
 import Footer from './sections/Footer';
 import WhatsAppWidget from './components/WhatsAppWidget';
@@ -72,6 +73,7 @@ function App() {
         <Menu />
         <Testimonials />
         <Gallery />
+        <LocalFaq />
         <Contact />
       </main>
       <Footer />

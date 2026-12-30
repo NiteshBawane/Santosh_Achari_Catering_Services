@@ -18,7 +18,8 @@
     "getQuote": "Get a Quote",
     "yearsExperience": "Years of Experience",
     "eventsCatered": "Events Catered",
-    "signatureDishes": "Signature Dishes"
+    "signatureDishes": "Signature Dishes",
+    "locationTag": "Santosh Achari Caterings • Ghugus, Chandrapur"
   },
   "about": {
     "label": "About Us",
@@ -151,6 +152,50 @@
     "madeWith": "Made with",
     "forFoodLovers": "for food lovers",
     "privacy": "Privacy Policy",
-    "terms": "Terms of Service"
+    "terms": "Terms of Service",
+    "servingAreas": "Serving Ghugus, Chandrapur, Ballarpur, Wani, Rajura, Tadoba & across Maharashtra."
+  },
+  "faq": {
+    "areasLabel": "Service Areas",
+    "areasTitle": "Proudly Serving Ghugus & Chandrapur District",
+    "areasDesc": "Looking for reliable catering near you? Santosh Achari Caterings brings full-service kitchens, live food counters, and authentic Indian menus to venues and homes across the region.",
+    "areas": {
+      "ghugus": { "name": "Ghugus", "desc": "Home kitchen & priority event service" },
+      "chandrapur": { "name": "Chandrapur", "desc": "Weddings, halls & corporate feasts" },
+      "ballarpur": { "name": "Ballarpur", "desc": "Family celebrations & receptions" },
+      "wani": { "name": "Wani", "desc": "Festive & traditional Maharashtrian menus" },
+      "rajura": { "name": "Rajura", "desc": "Custom veg & non-veg event catering" },
+      "tadoba": { "name": "Tadoba Region", "desc": "Destination gatherings & resort events" }
+    },
+    "label": "Local FAQ",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about booking Santosh Achari Caterings in Ghugus and nearby areas.",
+    "callCta": "Call +91 86260 15315 for Catering Near You",
+    "items": {
+      "q1": {
+        "q": "Who is the best catering service in Ghugus, Chandrapur?",
+        "a": "Santosh Achari Caterings has been trusted across Ghugus and Chandrapur District since 1991. With over 35 years of experience, 5,000+ weddings and celebrations catered, and 1,000+ five-star reviews, our team delivers authentic Maharashtrian and Indian cuisine with full end-to-end service."
+      },
+      "q2": {
+        "q": "Does Santosh Achari Caterings serve weddings and receptions near Ghugus?",
+        "a": "Yes. We specialize in wedding catering, engagements, haldi, sangeet, and receptions in Ghugus, Chandrapur, Ballarpur, Wani, Rajura, and surrounding areas—including live cooking stations, traditional thali spreads, and trained serving staff."
+      },
+      "q3": {
+        "q": "Can I book catering near me for small family functions and Vastu Shanti?",
+        "a": "Yes. Whether you are hosting an intimate Vastu Shanti housewarming, birthday, anniversary, naming ceremony, or festival gathering at home or at a local hall, we customize menus to fit your guest count and budget."
+      },
+      "q4": {
+        "q": "What are the signature dishes at Santosh Achari Caterings?",
+        "a": "Our most requested dishes include Palak Patwadi, Corn Palak, Tawa Sabji, Paneer Hyderabadi, Chicken Biryani, Mutton Curry, Indo-Chinese starters, and warm Gulab Jamun—prepared fresh with traditional spices and hygienic kitchen standards."
+      },
+      "q5": {
+        "q": "Do you cater corporate events and festival celebrations outside Ghugus?",
+        "a": "Yes. Alongside Ghugus, we regularly cater corporate conferences, office lunches, Diwali, Ganeshotsav, Navratri, and community events across Chandrapur, Ballarpur, Wani, Rajura, the Tadoba region, and Maharashtra."
+      },
+      "q6": {
+        "q": "How do I check Shubh Muhurat dates and get a quote from Santosh Achari Caterings?",
+        "a": "Scroll to our Contact section to view 2026–2027 Shubh Muhurat wedding dates, pre-fill your preferred event date, and send your inquiry directly via WhatsApp (+91 86260 15315) or email (bhushandhengle57@gmail.com)."
+      }
+    }
   }
 }

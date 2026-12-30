@@ -9,6 +9,7 @@ const quickLinks = [
   { href: '#menu', label: 'Our Menu' },
   { href: '#services', label: 'Services' },
   { href: '#gallery', label: 'Gallery' },
+  { href: '#faq', label: 'Areas & FAQ' },
   { href: '#contact', label: 'Contact' },
 ];
 
@@ -177,6 +178,10 @@ export default function Footer() {
                   Ghugus, Chandrapur District
                   <br />
                   Maharashtra, India
+                  <br />
+                  <span className="text-xs text-white/45 mt-1 block">
+                    {t('footer.servingAreas')}
+                  </span>
                 </span>
               </li>
               <li className="flex items-center gap-3">

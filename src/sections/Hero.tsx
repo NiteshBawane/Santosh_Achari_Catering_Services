@@ -91,6 +91,20 @@ export default function Hero() {
       <div className="relative z-10 min-h-screen flex items-center">
         <div className="w-full px-4 sm:px-6 lg:px-12 xl:px-20 py-32">
           <div className="max-w-3xl">
+            {/* Brand & Location Badge */}
+            <div
+              className={`mb-4 transition-all duration-700 ${
+                isLoaded
+                  ? 'opacity-100 translate-y-0'
+                  : 'opacity-0 translate-y-6'
+              }`}
+              style={{ transitionDelay: '250ms' }}
+            >
+              <span className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-golden/40 text-golden text-xs sm:text-sm font-semibold tracking-wider uppercase">
+                {t('hero.locationTag')}
+              </span>
+            </div>
+
             {/* Script Label */}
             <div
               className={`transition-all duration-700 ${
