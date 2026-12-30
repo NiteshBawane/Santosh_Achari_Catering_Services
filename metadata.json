@@ -1,0 +1,6 @@
+{
+  "name": "Santosh Achari Caterings",
+  "description": "Authentic Indian catering in Ghugus, Maharashtra featuring multilingual support (English, Hindi, Marathi), signature dishes, event services, Shubh Muhurat date picker, and direct inquiry options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

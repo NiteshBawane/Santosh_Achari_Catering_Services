@@ -1,0 +1,17 @@
+{
+  "name": "Santosh Achari Caterings",
+  "short_name": "SAC Caterings",
+  "description": "Authentic Indian and Maharashtrian catering in Ghugus, Chandrapur District, Maharashtra since 1991.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff8f5",
+  "theme_color": "#e47a53",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/hero-thali.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
