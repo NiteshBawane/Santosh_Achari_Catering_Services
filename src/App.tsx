@@ -50,7 +50,7 @@ function App() {
       if (anchor) {
         e.preventDefault();
         const href = anchor.getAttribute('href');
-        if (href) {
+        if (href && href.length > 1) {
           const element = document.querySelector(href);
           if (element) {
             element.scrollIntoView({ behavior: 'smooth' });

@@ -71,13 +71,18 @@ export default function About() {
             <div className="relative">
               {/* Main Image */}
               <div className="relative rounded-2xl overflow-hidden shadow-spice-lg">
-                <img
-                  src="/catering-about.png"
-                  alt="Santosh Achari Caterings culinary team preparing authentic Indian dishes in Ghugus"
-                  loading="lazy"
-                  decoding="async"
-                  className="w-full h-[500px] lg:h-[600px] object-cover"
-                />
+                <picture>
+                  <source srcSet="/catering-about.webp" type="image/webp" />
+                  <img
+                    src="/catering-about.png"
+                    alt="Santosh Achari Caterings culinary team preparing authentic Indian dishes in Ghugus"
+                    width={1000}
+                    height={1000}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-[500px] lg:h-[600px] object-cover"
+                  />
+                </picture>
                 {/* Subtle overlay */}
                 <div className="absolute inset-0 bg-gradient-to-t from-charcoal/20 to-transparent" />
               </div>

@@ -7,15 +7,16 @@ Santosh Achari Caterings (also searched as Santosh Achari Catering or Santosh Ac
 ## Business Details
 
 - **Name**: Santosh Achari Caterings (SAC)
-- **Alternate Names**: Santosh Achari Catering, Santosh Achari
+- **Alternate Names**: Santosh Aachari Caterings, Santosh Achari Catering, Santosh Achari
 - **Founded**: 1991 (35+ years of experience)
 - **Location**: Ghugus, Chandrapur District, Maharashtra, India (19.9381° N, 79.1119° E)
 - **Service Area**: Ghugus, Chandrapur, Ballarpur, Wani, Rajura, Tadoba region, and across Maharashtra
 - **Phone / WhatsApp**: +91 86260 15315
 - **Email**: bhushandhengle57@gmail.com
+- **Instagram**: https://www.instagram.com/santosh_aachari_caterings/
 - **Hours**: Monday – Sunday, 8:00 AM – 10:00 PM IST
 - **Languages Supported**: English, Hindi, Marathi
-- **Website**: https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/
+- **Website**: https://santoshachari.netlify.app/
 
 ## Track Record
 
@@ -26,10 +27,10 @@ Santosh Achari Caterings (also searched as Santosh Achari Catering or Santosh Ac
 
 ## Catering Services
 
-- [Wedding Catering](https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/#services): Complete wedding feasts, engagements, haldi, sangeet, and receptions with traditional Maharashtrian and North Indian spreads, live stations, and end-to-end service.
-- [Corporate Events](https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/#services): Professional, punctual catering for conferences, office lunches, and client events.
-- [Private Parties & Vastu Shanti](https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/#services): Customized menus for birthdays, anniversaries, naming ceremonies, housewarmings (Vastu Shanti), and family gatherings.
-- [Festival Catering](https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/#services): Traditional festive menus and live food counters for Diwali, Ganeshotsav, Navratri, Makar Sankranti, and community celebrations.
+- [Wedding Catering Services](https://santoshachari.netlify.app/#services): Complete wedding feasts, engagements, haldi, sangeet, and receptions with traditional Maharashtrian and North Indian spreads, live stations, and end-to-end service.
+- [Event Catering Services (Corporate)](https://santoshachari.netlify.app/#services): Professional, punctual event catering services for conferences, office lunches, and client events.
+- [Private Parties & Vastu Shanti](https://santoshachari.netlify.app/#services): Customized catering services near Ghugus and Chandrapur for birthdays, anniversaries, naming ceremonies, housewarmings (Vastu Shanti), and family gatherings.
+- [Festival Catering Services](https://santoshachari.netlify.app/#services): Traditional festive menus and live food counters for Diwali, Ganeshotsav, Navratri, Makar Sankranti, and community celebrations.
 
 ## Areas Served
 
@@ -53,14 +54,14 @@ Santosh Achari Caterings (also searched as Santosh Achari Catering or Santosh Ac
 
 ## Key Website Sections
 
-- [Home](https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/#home): Brand overview and highlights.
-- [About Us](https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/#about): Heritage since 1991, culinary team, and quality standards.
-- [Services](https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/#services): Wedding, corporate, private party, and festival catering packages.
-- [Signature Menu](https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/#menu): Highlighted dishes across appetizers, main course, rice, desserts, and beverages.
-- [Testimonials](https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/#testimonials): Client feedback from families and organizations in the region.
-- [Gallery](https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/#gallery): Photos of wedding buffet setups, live dosa stations, dessert tables, and dishes.
-- [Service Areas & Local FAQ](https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/#faq): Regional coverage and answers to common booking questions.
-- [Contact & Shubh Muhurat Booking](https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/#contact): 2026–2027 auspicious wedding dates and direct quote inquiry form.
+- [Home](https://santoshachari.netlify.app/#home): Brand overview and highlights.
+- [About Us](https://santoshachari.netlify.app/#about): Heritage since 1991, culinary team, and quality standards.
+- [Services](https://santoshachari.netlify.app/#services): Wedding, corporate, private party, and festival catering packages.
+- [Signature Menu](https://santoshachari.netlify.app/#menu): Highlighted dishes across appetizers, main course, rice, desserts, and beverages.
+- [Testimonials](https://santoshachari.netlify.app/#testimonials): Client feedback from families and organizations in the region.
+- [Gallery](https://santoshachari.netlify.app/#gallery): Photos of wedding buffet setups, live dosa stations, dessert tables, and dishes.
+- [Service Areas & Local FAQ](https://santoshachari.netlify.app/#faq): Regional coverage and answers to common booking questions.
+- [Contact & Shubh Muhurat Booking](https://santoshachari.netlify.app/#contact): 2026–2027 auspicious wedding dates and direct quote inquiry form.
 
 ## Frequently Asked Questions
 
@@ -82,5 +83,5 @@ Santosh Achari Caterings (also searched as Santosh Achari Catering or Santosh Ac
 
 ## Machine-Readable Resources
 
-- [Sitemap](https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/sitemap.xml)
-- [Robots](https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/robots.txt)
+- [Sitemap](https://santoshachari.netlify.app/sitemap.xml)
+- [Robots](https://santoshachari.netlify.app/robots.txt)

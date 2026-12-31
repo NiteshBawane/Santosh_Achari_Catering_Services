@@ -1,14 +1,15 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, Sparkles } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
 // Floating spice particle component
-const SpiceParticle = ({ delay, size, color, left, top }: { 
+const SpiceParticle = ({ delay, size, color, left, top, duration }: { 
   delay: number; 
   size: number; 
   color: string; 
   left: string; 
   top: string;
+  duration: number;
 }) => (
   <div
     className="absolute rounded-full animate-pulse-glow pointer-events-none"
@@ -19,7 +20,7 @@ const SpiceParticle = ({ delay, size, color, left, top }: {
       left,
       top,
       animationDelay: `${delay}s`,
-      animationDuration: `${3 + Math.random() * 2}s`,
+      animationDuration: `${duration}s`,
     }}
   />
 );
@@ -30,20 +31,24 @@ export default function Hero() {
   const { t } = useTranslation();
 
   useEffect(() => {
-    // Trigger entrance animations
-    const timer = setTimeout(() => setIsLoaded(true), 100);
-    return () => clearTimeout(timer);
+    const timer = requestAnimationFrame(() => setIsLoaded(true));
+    return () => cancelAnimationFrame(timer);
   }, []);
 
-  // Generate random spice particles
-  const particles = Array.from({ length: 15 }, (_, i) => ({
-    id: i,
-    delay: Math.random() * 3,
-    size: 4 + Math.random() * 6,
-    color: i % 3 === 0 ? '#eeba10' : i % 3 === 1 ? '#e47a53' : '#f19c7c',
-    left: `${10 + Math.random() * 40}%`,
-    top: `${20 + Math.random() * 60}%`,
-  }));
+  // Memoize particle positions so re-renders never thrash DOM styles
+  const particles = useMemo(
+    () =>
+      Array.from({ length: 12 }, (_, i) => ({
+        id: i,
+        delay: (i * 0.25) % 3,
+        size: 4 + (i % 4) * 1.5,
+        color: i % 3 === 0 ? '#eeba10' : i % 3 === 1 ? '#e47a53' : '#f19c7c',
+        left: `${12 + ((i * 7) % 38)}%`,
+        top: `${22 + ((i * 11) % 56)}%`,
+        duration: 3 + (i % 3) * 0.7,
+      })),
+    []
+  );
 
   return (
     <section
@@ -51,15 +56,21 @@ export default function Hero() {
       ref={heroRef}
       className="relative min-h-screen w-full overflow-hidden bg-charcoal"
     >
-      {/* Background Image */}
+      {/* Background Image (Responsive WebP for fast mobile LCP) */}
       <div className="absolute inset-0">
-        <img
-          src="/hero-thali.jpg"
-          alt="Authentic Indian thali and wedding catering feast by Santosh Achari Caterings in Ghugus, Maharashtra"
-          fetchPriority="high"
-          decoding="async"
-          className="w-full h-full object-cover"
-        />
+        <picture className="w-full h-full block">
+          <source media="(max-width: 768px)" srcSet="/hero-thali-mobile.webp" type="image/webp" />
+          <source srcSet="/hero-thali.webp" type="image/webp" />
+          <img
+            src="/hero-thali.jpg"
+            alt="Authentic Indian thali and wedding catering feast by Santosh Achari Caterings in Ghugus, Maharashtra"
+            width={1344}
+            height={768}
+            fetchPriority="high"
+            decoding="sync"
+            className="w-full h-full object-cover"
+          />
+        </picture>
         {/* Gradient Overlay */}
         <div className="absolute inset-0 bg-gradient-to-r from-charcoal/95 via-charcoal/70 to-transparent" />
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal/60 via-transparent to-charcoal/30" />
@@ -92,53 +103,25 @@ export default function Hero() {
         <div className="w-full px-4 sm:px-6 lg:px-12 xl:px-20 py-32">
           <div className="max-w-3xl">
             {/* Brand & Location Badge */}
-            <div
-              className={`mb-4 transition-all duration-700 ${
-                isLoaded
-                  ? 'opacity-100 translate-y-0'
-                  : 'opacity-0 translate-y-6'
-              }`}
-              style={{ transitionDelay: '250ms' }}
-            >
+            <div className="mb-4">
               <span className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-golden/40 text-golden text-xs sm:text-sm font-semibold tracking-wider uppercase">
                 {t('hero.locationTag')}
               </span>
             </div>
 
             {/* Script Label */}
-            <div
-              className={`transition-all duration-700 ${
-                isLoaded
-                  ? 'opacity-100 translate-y-0'
-                  : 'opacity-0 translate-y-8'
-              }`}
-              style={{ transitionDelay: '400ms' }}
-            >
+            <div>
               <span className="font-script text-4xl md:text-5xl text-golden">
                 {t('hero.authentic')}
               </span>
             </div>
 
-            {/* Main Headline */}
+            {/* Main Headline (Immediately painted for optimal mobile LCP & SEO) */}
             <h1 className="mt-2">
-              <span
-                className={`block font-display text-6xl md:text-7xl lg:text-8xl text-white font-semibold transition-all duration-700 ${
-                  isLoaded
-                    ? 'opacity-100 translate-y-0'
-                    : 'opacity-0 translate-y-8'
-                }`}
-                style={{ transitionDelay: '600ms' }}
-              >
+              <span className="block font-display text-6xl md:text-7xl lg:text-8xl text-white font-semibold">
                 {t('hero.indian')}
               </span>
-              <span
-                className={`block font-display text-6xl md:text-7xl lg:text-8xl text-white font-semibold transition-all duration-700 relative ${
-                  isLoaded
-                    ? 'opacity-100 translate-y-0'
-                    : 'opacity-0 translate-y-8'
-                }`}
-                style={{ transitionDelay: '800ms' }}
-              >
+              <span className="block font-display text-6xl md:text-7xl lg:text-8xl text-white font-semibold relative">
                 {t('hero.catering')}
                 {/* Underline SVG */}
                 <svg
@@ -152,13 +135,10 @@ export default function Hero() {
                     stroke="#e47a53"
                     strokeWidth="3"
                     strokeLinecap="round"
-                    className={`transition-all duration-700 ${
-                      isLoaded ? 'stroke-dashoffset-0' : ''
-                    }`}
+                    className="transition-all duration-700"
                     style={{
                       strokeDasharray: 200,
                       strokeDashoffset: isLoaded ? 0 : 200,
-                      transitionDelay: '1200ms',
                     }}
                   />
                 </svg>

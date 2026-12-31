@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Facebook, Instagram, Twitter, Linkedin, Heart, ArrowUp } from 'lucide-react';
+import { Facebook, Instagram, Linkedin, Youtube, Heart, ArrowUp, MessageCircle, MapPin, Phone, Mail } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import SacLogo from '@/components/SacLogo';
 
@@ -20,11 +20,38 @@ const services = [
   { href: '#services', label: 'Festival Catering' },
 ];
 
-const socialLinks = [
-  { icon: Facebook, href: '#', label: 'Facebook' },
-  { icon: Instagram, href: '#', label: 'Instagram' },
-  { icon: Twitter, href: '#', label: 'Twitter' },
-  { icon: Linkedin, href: '#', label: 'LinkedIn' },
+const safeHttpUrl = (url?: string): string | null => {
+  if (!url) return null;
+  try {
+    const parsed = new URL(url.trim());
+    return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? parsed.toString() : null;
+  } catch {
+    return null;
+  }
+};
+
+const INSTAGRAM_URL = 'https://www.instagram.com/santosh_aachari_caterings/';
+
+interface SocialLinkItem {
+  icon: typeof Facebook;
+  href: string;
+  label: string;
+  external: boolean;
+}
+
+const optionalSocialProfiles: SocialLinkItem[] = [
+  { icon: Facebook, href: safeHttpUrl(import.meta.env.VITE_FACEBOOK_URL) || '', label: 'Facebook', external: true },
+  { icon: Youtube, href: safeHttpUrl(import.meta.env.VITE_YOUTUBE_URL) || '', label: 'YouTube', external: true },
+  { icon: Linkedin, href: safeHttpUrl(import.meta.env.VITE_LINKEDIN_URL) || '', label: 'LinkedIn', external: true },
+].filter((item) => Boolean(item.href));
+
+const socialLinks: SocialLinkItem[] = [
+  { icon: Instagram, href: INSTAGRAM_URL, label: 'Instagram (@santosh_aachari_caterings)', external: true },
+  ...optionalSocialProfiles,
+  { icon: MessageCircle, href: 'https://wa.me/918626015315', label: 'WhatsApp', external: true },
+  { icon: MapPin, href: 'https://www.google.com/maps/search/?api=1&query=Ghugus,+Chandrapur,+Maharashtra,+India', label: 'Google Maps Location', external: true },
+  { icon: Phone, href: 'tel:+918626015315', label: 'Call Us', external: false },
+  { icon: Mail, href: 'mailto:bhushandhengle57@gmail.com', label: 'Email Us', external: false },
 ];
 
 export default function Footer() {
@@ -91,20 +118,33 @@ export default function Footer() {
               {t('footer.desc')}
             </p>
             
-            {/* Social Links */}
-            <div className="mt-6 flex gap-3">
+            {/* Social & Contact Channel Links */}
+            <div className="mt-6 flex flex-wrap gap-3 relative z-10">
               {socialLinks.map((social, index) => (
                 <a
                   key={social.label}
                   href={social.href}
-                  className="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center text-white/60 hover:bg-coral hover:border-coral hover:text-white transition-all duration-300 hover:scale-110 hover:rotate-6"
+                  target={social.external ? '_blank' : undefined}
+                  rel={social.external ? 'noopener noreferrer' : undefined}
+                  title={social.label}
+                  className="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center text-white/75 hover:bg-coral hover:border-coral hover:text-white transition-all duration-300 hover:scale-110 hover:rotate-6 cursor-pointer"
                   style={{ transitionDelay: `${index * 50}ms` }}
                   aria-label={social.label}
                 >
-                  <social.icon className="w-4 h-4" />
+                  <social.icon className="w-4 h-4 pointer-events-none" />
                 </a>
               ))}
             </div>
+
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white/90 text-xs font-semibold hover:bg-coral hover:border-coral transition-colors cursor-pointer relative z-10"
+            >
+              <Instagram className="w-4 h-4 pointer-events-none" />
+              <span>Follow @santosh_aachari_caterings</span>
+            </a>
           </div>
 
           {/* Quick Links */}
@@ -250,13 +290,13 @@ export default function Footer() {
             </p>
             <div className="flex gap-6">
               <a
-                href="#"
+                href="#contact"
                 className="text-white/40 text-sm hover:text-coral transition-colors"
               >
                 {t('footer.privacy')}
               </a>
               <a
-                href="#"
+                href="#contact"
                 className="text-white/40 text-sm hover:text-coral transition-colors"
               >
                 {t('footer.terms')}

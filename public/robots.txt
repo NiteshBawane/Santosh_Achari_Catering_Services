@@ -27,5 +27,5 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/sitemap.xml
-# LLM-friendly summary: https://ais-pre-k7xy3fkctcph2jubbtoh3m-133336280095.asia-southeast1.run.app/llms.txt
+Sitemap: https://santoshachari.netlify.app/sitemap.xml
+# LLM-friendly summary: https://santoshachari.netlify.app/llms.txt

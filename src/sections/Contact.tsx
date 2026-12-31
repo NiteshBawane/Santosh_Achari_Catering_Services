@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Phone, Mail, MapPin, Clock, Send, CheckCircle, Calendar as CalendarIcon, Sparkles, MessageSquare } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, Send, CheckCircle, Calendar as CalendarIcon, Sparkles, MessageSquare, Instagram } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -30,13 +30,22 @@ const contactInfo = [
     icon: MapPin,
     label: 'Address',
     value: 'Ghugus, Chandrapur District, Maharashtra, India',
-    href: '#',
+    href: 'https://www.google.com/maps/search/?api=1&query=Ghugus,+Chandrapur,+Maharashtra,+India',
+    external: true,
   },
   {
     icon: Clock,
     label: 'Hours',
     value: 'Mon-Sun: 8:00 AM - 10:00 PM',
-    href: '#',
+    href: '',
+    external: false,
+  },
+  {
+    icon: Instagram,
+    label: 'Instagram',
+    value: '@santosh_aachari_caterings',
+    href: 'https://www.instagram.com/santosh_aachari_caterings/',
+    external: true,
   },
 ];
 
@@ -308,24 +317,43 @@ export default function Contact() {
               }`}
               style={{ transitionDelay: '300ms' }}
             >
-              {contactInfo.map((item, index) => (
-                <a
-                  key={item.label}
-                  href={item.href}
-                  className="flex items-start gap-3.5 group p-2 rounded-xl hover:bg-white/5 transition-all duration-300"
-                  style={{ transitionDelay: `${400 + index * 100}ms` }}
-                >
-                  <div className="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center flex-shrink-0 transition-all duration-300 group-hover:bg-golden">
-                    <item.icon className="w-4 h-4 text-golden group-hover:text-white transition-colors" />
-                  </div>
-                  <div>
-                    <div className="text-white/60 text-xs">{item.label}</div>
-                    <div className="text-white text-sm font-medium group-hover:text-golden transition-colors">
-                      {item.value}
+              {contactInfo.map((item, index) => {
+                const isLink = Boolean(item.href);
+                const isExternal = 'external' in item && item.external;
+                const content = (
+                  <>
+                    <div className="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center flex-shrink-0 transition-all duration-300 group-hover:bg-golden">
+                      <item.icon className="w-4 h-4 text-golden group-hover:text-white transition-colors" />
                     </div>
+                    <div>
+                      <div className="text-white/60 text-xs">{item.label}</div>
+                      <div className="text-white text-sm font-medium group-hover:text-golden transition-colors">
+                        {item.value}
+                      </div>
+                    </div>
+                  </>
+                );
+                return isLink ? (
+                  <a
+                    key={item.label}
+                    href={item.href}
+                    target={isExternal ? '_blank' : undefined}
+                    rel={isExternal ? 'noopener noreferrer' : undefined}
+                    className="flex items-start gap-3.5 group p-2 rounded-xl hover:bg-white/5 transition-all duration-300"
+                    style={{ transitionDelay: `${400 + index * 100}ms` }}
+                  >
+                    {content}
+                  </a>
+                ) : (
+                  <div
+                    key={item.label}
+                    className="flex items-start gap-3.5 group p-2 rounded-xl"
+                    style={{ transitionDelay: `${400 + index * 100}ms` }}
+                  >
+                    {content}
                   </div>
-                </a>
-              ))}
+                );
+              })}
             </div>
           </div>
 
